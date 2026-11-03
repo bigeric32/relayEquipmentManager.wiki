@@ -1,3 +1,5 @@
+> **This fork has moved.** It is archived and no longer updated. The current fork is **[bigEricPool/relayEquipmentManager](https://github.com/bigEricPool/relayEquipmentManager)**. The page below describes the old AutoSwg % test release (v0.1.0), since replaced by SWG Assist, and is kept as a record.
+
 # relayEquipmentManager — AutoSwg % Fork
 
 This repo contributes a relay-shutdown fix (`fix/relay-shutdown` branch) used
